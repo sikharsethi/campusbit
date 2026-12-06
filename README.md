@@ -4,7 +4,7 @@ Free tools for students that run entirely in your browser: merge, split and sign
 
 **Your files are never uploaded.** Everything is processed on your device. No sign-up, no account.
 
-**Live:** https://YOUR-DOMAIN
+**Live:** https://campusbits.vercel.app/
 
 ![Campusbit](og.png)
 
@@ -75,7 +75,3 @@ Check each licence yourself before you redistribute or sell the product.
 ## Contributing
 
 Issues and pull requests are welcome. Each tool is one function in `index.html`, so a new tool is a small change.
-
-## Licence
-
-<!-- Add the licence you choose here, for example MIT. Without one, others have no permission to reuse the code. -->
